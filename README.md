@@ -12,7 +12,7 @@ Curated papers, mechanism guides and traceable evidence on memory for GUI and co
 
 [Start Here](#start) · [Paper Library](#shelves) · [Full Catalogue](CATALOGUE.md) · [Benchmarks](#benchmarks) · [Our Survey](#survey) · [Evidence](#evidence)
 
-**Paper — Coming soon** · **50 curated readings** · **357 classified works through 2026-10-31**
+**Paper — Coming soon** · **51 curated readings** · **357 classified works through 2026-10-31**
 
 </div>
 
@@ -39,7 +39,7 @@ Curated papers, mechanism guides and traceable evidence on memory for GUI and co
 
 ## 📚 Paper Library
 
-These shelves offer 50 selected readings, including background surveys. The [full catalogue](CATALOGUE.md) covers 357 distinct works selected for the survey through **2026-10-31**: 304 direct-memory studies and 53 related evaluation/security studies. Its seven themes provide reading routes, with retained objects, subsequent GUI uses and original-source links; the [CSV](catalogue.csv) also records consulted versions and source passages. Selection is based on contribution to the framework and may omit relevant work.
+These shelves offer 51 selected readings, including background surveys. The [full catalogue](CATALOGUE.md) covers 357 distinct works selected for the survey through **2026-10-31**: 304 direct-memory studies and 53 related evaluation/security studies. Its seven themes provide reading routes, with retained objects, subsequent GUI uses and original-source links; the [CSV](catalogue.csv) also records consulted versions and source passages. Selection is based on contribution to the framework and may omit relevant work.
 
 The [companion data](#evidence) provide the 357-work catalogue, explicit matrix assignments, corpus statistics, executed queries and selection totals. Reading notes below link to the consulted sources.
 
@@ -50,6 +50,11 @@ The [companion data](#evidence) provide the 357-work catalogue, explicit matrix 
 ### 🖥️ Task State & Visual History
 
 Keeping the information needed for the next action.
+
+**TickCUA** · 2026<br>
+[TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286v1)<br>
+A writer saves a visual key when a job meets the command. A pointer matches that key after sorting, when the original alert has disappeared.<br>
+[Source: §§4.1–4.3, Appendix D](https://arxiv.org/pdf/2612.44286v1#page=4)
 
 **MFM** · 2026<br>
 [Multimodal Filesystem Memory For Long-Horizon Embodied Agents](https://arxiv.org/html/2610.22686v2)<br>
